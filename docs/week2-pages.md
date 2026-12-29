@@ -61,3 +61,9 @@ Login:
 - Password
 - Login Button
 - Forgot Password Link
+
+## ERD
+
+A User has many Posts. Posts and Tags are many-to-many. A Post's status is draft or published.
+
+![BlogCraft ERD](erd/blogcraft-erd.png)
